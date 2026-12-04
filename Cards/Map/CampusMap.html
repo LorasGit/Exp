@@ -325,32 +325,31 @@
    * Values beginning with E followed by a number are treated as entrances.
    * All other values are treated as building/marker IDs.
    */
-  function getParamSelections(){
-    const qs = new URLSearchParams(location.search);
-    const raw = qs.get('b');
+function getParamSelections(){
+  const qs = new URLSearchParams(location.search);
+  const raw = qs.get('b');
 
-    if(!raw){
-      return {
-        buildings: [],
-        entrances: []
-      };
-    }
-
-    const values = raw
-      .split(',')
-      .map(s => s.trim())
-      .filter(Boolean);
-
+  if(!raw){
     return {
-      buildings: values
-        .filter(v => !/^E\d+$/i.test(v))
-        .map(v => v.toUpperCase()),
-
-      entrances: values
-        .filter(v => /^E\d+$/i.test(v))
-        .map(v => v.toUpperCase())
+      buildings: [],
+      entrances: []
     };
   }
+
+  const values = raw
+    .split(',')
+    .map(s => s.trim().toUpperCase())
+    .filter(Boolean);
+
+  const entranceCodes = new Set(
+    Object.keys(entranceCodeMap).map(code => code.toUpperCase())
+  );
+
+  return {
+    buildings: values.filter(v => !entranceCodes.has(v)),
+    entrances: values.filter(v => entranceCodes.has(v))
+  };
+}
 
   // Resolve entrance codes/phrases -> concrete tag keys
   function resolveEntranceTags(inputTags){
