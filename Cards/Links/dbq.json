@@ -1,0 +1,27 @@
+{
+  "headerImage": "https://lorasgit.github.io/Exp/Cards/Links/dubuque.jpg",
+  "headerTitle": "Dubuque",
+  "links": [
+    {
+      "url": "https://www.cityofdubuque.org/1238/Street-Closure-Detour-Emergency-Alerts",
+      "icon": "home",
+      "text": "Road Closures and Alerts"
+    },
+    {
+      "url": "https://www.cityofdubuque.org/1977/Connect-With-Us",
+      "icon": "request_page",
+      "text": "Social Media"
+    },
+    {
+      "url": "https://www.cityofdubuque.org/1854/Routes-and-Schedules",
+      "icon": "arrow_warm_up",
+      "text": "Bus Schedules"
+    }   ,
+        {
+      "url": "https://www.cityofdubuque.org/2913/Get-Involved",
+      "icon": "arrow_warm_up",
+      "text": "Get Involved"
+    }   
+
+  ]
+}
