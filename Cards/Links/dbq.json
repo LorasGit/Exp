@@ -4,22 +4,22 @@
   "links": [
     {
       "url": "https://www.cityofdubuque.org/1238/Street-Closure-Detour-Emergency-Alerts",
-      "icon": "home",
+      "icon": "notifications_active",
       "text": "Road Closures and Alerts"
     },
     {
       "url": "https://www.cityofdubuque.org/1977/Connect-With-Us",
-      "icon": "request_page",
+      "icon": "share",
       "text": "Social Media"
     },
     {
       "url": "https://www.cityofdubuque.org/1854/Routes-and-Schedules",
-      "icon": "arrow_warm_up",
+      "icon": "directions_bus",
       "text": "Bus Schedules"
     }   ,
         {
       "url": "https://www.cityofdubuque.org/2913/Get-Involved",
-      "icon": "arrow_warm_up",
+      "icon": "diversity_3",
       "text": "Get Involved"
     }   
 
