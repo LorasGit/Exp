@@ -13,7 +13,8 @@
       "label1": "Academic Success (InsideLoras)",
       "URL1": "https://lorasedu.sharepoint.com/Academics/Supports/TheLearningCommons/Success/SitePages/Home.aspx",
       "label2": "Academic Supports",
-      "URL2": "https://lorasedu.sharepoint.com/Academics/Supports/SitePages/Home.aspx"
+      "URL2": "https://lorasedu.sharepoint.com/Academics/Supports/SitePages/Home.aspx",
+      "x": "The Academic Success Center is on the second floor."
     },
     {
       "id": "CSE",
@@ -28,7 +29,8 @@
       "label1": "",
       "URL1": "https://loras.edu/student-empowerment-success/",
       "label2": "",
-      "URL2": ""
+      "URL2": "",
+      "x": "The Center for Student Empowerment and Success in in room 560."
     },
     {
       "id": "cc",
