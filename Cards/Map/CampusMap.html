@@ -206,10 +206,11 @@
     "info desk":        [{ building:"2", abs:{ x:780, y:320 }, label:"ACC Info Desk and Campus Security" }]
   };
 
-  // Entrance codes -> canonical tags
-  const entranceCodeMap = {
-    "E1": "technology center"
-  };
+const entranceCodeMap = {
+  "E1": "technology center", // CTK Technology Center ?b=7%2CE1
+  "E2": "bookstore",         // MARC Dewey's Perch ?b=1%2CE2
+  "E3": "campus security"    // ACC Info Desk / Campus Security ?b=2%2CE3
+};
 
   function visibleName(raw){
     return String(raw||'').split('|')[0].trim();
