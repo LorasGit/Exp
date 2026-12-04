@@ -21,6 +21,11 @@
       "url": "https://www.cityofdubuque.org/2913/Get-Involved",
       "icon": "diversity_3",
       "text": "Get Involved"
+    }   ,
+            {
+      "url": "https://cityofdubuque.org/471/Recreation-Division",
+      "icon": "attractions",
+      "text": "Recreation"
     }   
 
   ]
